@@ -1,0 +1,58 @@
+/* @tailwind base;
+@tailwind components;
+@tailwind utilities; */
+
+@import '../bootstrap_css/bootstrap.min.css';
+@import '../fonts/fontawesome-all.min.css';
+@import '../fonts/typicons.min.css';
+
+
+#nav1 {
+  background: linear-gradient(to right, #f5821f, #ff7600);
+}
+
+.nav-link {
+  padding: 5px !important;
+}
+
+.fas {
+  padding-left: 5px;
+  padding-right: 5px;
+}
+
+.typcn {
+  color: black !important;
+}
+
+.badge-counter {
+  margin-top: -1rem !important;
+}
+
+.form-control-user, .btn {
+  border-radius: 5px !important;
+}
+
+.form-control {
+  border-color: #c1c1c6;
+}
+
+.form-control:focus {
+  border: solid 2px #f5821f;
+  box-shadow: none;
+}
+
+.form-label {
+  color: black;
+}
+
+.bg-orange {
+  background: linear-gradient(to right, #f5821f, #ff7600);
+}
+
+#report_body td {
+  padding: 0px;
+}
+
+du{
+  border-bottom: double 3px;
+}
